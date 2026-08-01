@@ -36,13 +36,32 @@ li {
 
 #Home {
     background-color: antiquewhite;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
 }
 
-#Home > img {
-    width: 50vh;
-    height: auto;
-    opacity: 0.7;
-    border: 2px solid black;
+.right-dialouge {
+    display: block;
+    padding: 5vh;
+}
+
+.right-dialouge > h1 {
+    padding-bottom: 1vh;
+    font-family: "Kosugi Maru", sans-serif;
+}
+
+.right-dialouge > p {
+    font-family: "Kosugi Maru", sans-serif;
+    text-align: justify;
+}
+
+.home-left-png > img{
     display: flex;
-    margin-left: 50px;
+     width: 50vh;
+    height: auto;
+    flex-shrink: 0;
+    border: solid 5px black;
+    margin: 2vh;
+    background-color: #fff;
 }
